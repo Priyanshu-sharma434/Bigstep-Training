@@ -1,0 +1,20 @@
+{
+  "octocat": {
+    "username": "octocat",
+    "name": "The Octocat",
+    "followers": 23624,
+    "repositories": 8
+  },
+  "torvalds": {
+    "username": "torvalds",
+    "name": "Linus Torvalds",
+    "followers": 316072,
+    "repositories": 12
+  },
+  "priyanshu-byte-code": {
+    "username": "Priyanshu-byte-code",
+    "name": "Priyanshu Sharma",
+    "followers": 0,
+    "repositories": 4
+  }
+}
